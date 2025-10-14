@@ -45,10 +45,12 @@ There are some planned future work if I get around to it, but no clear deadline.
 
 ### Additional setup (recommended)
 
-<pre>
-<span style="color:red;">- EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManagers[MON_SPR_GFX_MANAGERS_COUNT] = {NULL};</span>
-<span style="color:green;">+ EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManager = NULL;</span>
-</pre>
+The UI is tuned for FRLG style font, which is shorter than Emerald. 
+
+```diff
+- EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManagers[MON_SPR_GFX_MANAGERS_COUNT] = {NULL};</span>
++ EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManager = NULL;</span>
+```
 
 ### Credits
 - RavePossum (BW summary screen)
