@@ -32,12 +32,9 @@ This is a demake of the summary screen from Pokemon Sword and Shield. It is base
 
 It features configs in `include/swsh_summary_screen.h` for things like:
 - Nature colors
-- PSS icons
-- Showing IV/EVs
-- Friendship level icon
-- Scrolling animated background
-- Show Gigantamax, Tera type
+- Show/hide: IV/EVs, PSS icons, Friendship level, Gigantamax, Tera type
 - Use SV type icon palettes instead of SwSh
+- Scrolling animated background
 
 **NOTES**
 > - This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen. Supported only for the expansion master branch (not upcoming).
