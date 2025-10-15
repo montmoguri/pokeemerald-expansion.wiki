@@ -22,6 +22,12 @@ Then sort out any merge conflicts and commit the merge.
 ## swsh_summary_screen
 [Branch link](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_summary_screen)
 
+https://github.com/user-attachments/assets/002d51a0-9140-4914-a9e6-f170799868e8
+
+https://github.com/user-attachments/assets/10366c47-c9c2-4c6c-99c5-25bb869729a6
+
+[swsh_summary_screen_demo_3.webm](https://github.com/user-attachments/assets/c118761f-c0ae-40ff-97a6-672c2b1f25ca)
+
 This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion).
 
 It features configs in `include/swsh_summary_screen.h` for things like:
