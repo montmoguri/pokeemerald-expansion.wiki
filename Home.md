@@ -45,7 +45,7 @@ There are some planned future work if I get around to it, but no clear deadline.
 
 ### Additional setup (recommended)
 
-The UI is tuned for FRLG style font, which is shorter than Emerald. 
+The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (Yeah, I think mine looks better. 😄) Make these changes in `graphics_file_rules.mk`. You might need to `make clean` and build again, sometimes it doesn't pick up changes to this file.
 
 ```diff
 - $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short.png
