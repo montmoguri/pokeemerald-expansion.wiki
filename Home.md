@@ -52,6 +52,16 @@ The UI is tuned for FRLG style font, which is shorter than Emerald.
 + $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums.png
 ```
 
+```diff
+- $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short_narrow.png
++ $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrow.png
+```
+
+```diff
+- $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short_narrower.png
++ $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrower.png
+```
+
 ### Credits
 - RavePossum (BW summary screen)
 - Vexx (auto-format code)
