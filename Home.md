@@ -23,6 +23,8 @@ Then sort out any merge conflicts and commit the merge.
 [Branch link](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_summary_screen)
 
 ![swsh_summary_screen_demo_1](https://github.com/user-attachments/assets/8ce7a0c8-90bc-4d58-a233-f4a4594c2c3c)
+![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
+![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
 
 
