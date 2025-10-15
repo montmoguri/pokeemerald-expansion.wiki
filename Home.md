@@ -39,12 +39,12 @@ It features configs in `include/swsh_summary_screen.h` for things like:
 - Show Gigantamax, Tera type
 - Use SV type icon palettes instead of SwSh
 
-**THINGS NOT SUPPORTED**
-- Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
-- Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
+**NOTES**
+> - This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen. Supported only for the expansion master branch (not upcoming).
+> - Not all held item descriptions would fit. Either change to FONT_SMALL or edit item descriptions in `src/data/items.h`
+> - NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
+> - NOT SUPPORTED: Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
 
-> Note: This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen.  
-> Supported only for the expansion master branch (not upcoming).
 
 There are some planned future work if I get around to it, but no deadline.
 
