@@ -1,11 +1,8 @@
 # Montblanc's Pokeemerald Expansion Feature Branch(es)
 
-This is a feature branch repo for **RHH's pokeemerald-expansion** based on **pret's pokeemerald decomp**.
-These are all currently up-to-date with **pokeemerald-expansion version 1.13.0**.
+This is a feature branch repo for **RHH's pokeemerald-expansion** based on **pret's pokeemerald decomp**. The current version was built on 1.13.0, so I would recommend updating before pulling.
 
-The current version was built on 1.13.0, so I would recommend updating before pulling.
-
-Please credit me and any other creators, **ESPECIALLY RAVEPOSSUM**, listed.
+I stand on the shoulder of giants, so please credit me and all other creators, listed.
 
 ---
 
@@ -37,15 +34,18 @@ It features configs in `include/swsh_summary_screen.h` for things like:
 - Alpha blending UI
 - Mon idle animations
 - Mon shadows
+- Use SV type icon palettes instead of SwSh
 
 > Note: This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen.  
 > Supported only for the expansion master branch (not upcoming).
 
 There are some planned future work if I get around to it, but no clear deadline.
 
-### Additional setup (recommended)
+### Additional font setup (recommended)
 
-The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (Yeah, I think mine looks better. 😄) Make these changes in `graphics_file_rules.mk`. You might need to `make clean` and build again, sometimes it doesn't pick up changes to this file.
+The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (Yeah, I think mine looks better in general. 😄)
+
+Make these changes in `graphics_file_rules.mk`. You might need to `make clean` and build again, sometimes it doesn't pick up changes to this file.
 
 ```diff
 - $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short.png
