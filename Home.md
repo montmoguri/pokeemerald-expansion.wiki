@@ -33,6 +33,10 @@ It features configs in `include/swsh_summary_screen.h` for things like:
 - Show Gigantamax, Tera type
 - Use SV type icon palettes instead of SwSh
 
+**THINGS NOT SUPPORTED**
+- Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
+- Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
+
 > Note: This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen.  
 > Supported only for the expansion master branch (not upcoming).
 
@@ -40,7 +44,7 @@ There are some planned future work if I get around to it, but no deadline.
 
 ### Additional font setup (recommended)
 
-The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (Yeah, I think mine looks better in general. 😄)
+The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (I think mine looks better anyways...)
 
 Make these changes in `graphics_file_rules.mk`. You might need to `make clean` and build again, sometimes it doesn't pick up changes to this file.
 
