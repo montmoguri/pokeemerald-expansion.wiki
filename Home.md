@@ -48,8 +48,8 @@ There are some planned future work if I get around to it, but no clear deadline.
 The UI is tuned for FRLG style font, which is shorter than Emerald. 
 
 ```diff
-- EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManagers[MON_SPR_GFX_MANAGERS_COUNT] = {NULL};</span>
-+ EWRAM_DATA static struct MonSpritesGfxManager *sMonSpritesGfxManager = NULL;</span>
+- $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short.png
++ $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums.png
 ```
 
 ### Credits
