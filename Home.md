@@ -25,21 +25,18 @@ Then sort out any merge conflicts and commit the merge.
 This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion).
 
 It features configs in `include/swsh_summary_screen.h` for things like:
-- Auto-formatting move descriptions
 - Nature colors
 - PSS icons
 - Showing IV/EVs
 - Friendship level icon
 - Scrolling animated background
-- Alpha blending UI
-- Mon idle animations
-- Mon shadows
+- Show Gigantamax, Tera type
 - Use SV type icon palettes instead of SwSh
 
 > Note: This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen.  
 > Supported only for the expansion master branch (not upcoming).
 
-There are some planned future work if I get around to it, but no clear deadline.
+There are some planned future work if I get around to it, but no deadline.
 
 ### Additional font setup (recommended)
 
@@ -74,6 +71,6 @@ Make these changes in `graphics_file_rules.mk`. You might need to `make clean` a
 - Skeli (heart indicator graphic, based on Unbound)
 - Zatsu (Tera type icons)
 
-
+---
 
 Reach out to me on TAH Discord **@montblanc09** if you find any bugs. (Sorry I tend to ignore DMs unless I know you)
