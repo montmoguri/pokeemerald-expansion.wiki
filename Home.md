@@ -28,7 +28,7 @@ Then sort out any merge conflicts and commit the merge.
 
 
 
-This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion).
+This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion). (Yeesh, even this whole wiki page markdown is heavily borrowed from Rave's.)
 
 It features configs in `include/swsh_summary_screen.h` for things like:
 - Nature colors
@@ -38,10 +38,12 @@ It features configs in `include/swsh_summary_screen.h` for things like:
 
 **NOTES**
 > - This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen. Supported only for the expansion master branch (not upcoming).
-> - Not all held item descriptions would fit. Either change to FONT_SMALL or edit item descriptions in `src/data/items.h`
 > - NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
 > - NOT SUPPORTED: Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
 
+**KNOWN ISSUE(S)**
+> - ⚠️ If you have the move Dragon Cheer in the first slot and press A to view its details on the Battle Moves page, the game will crash/reset. At the moment I'm not sure what's causing it. 🤷
+> - Most item descriptions on current expansion **should** fit in the Held Item print area; but there are cases, like `Leek` for example, that will not fit. Either change to FONT_SMALL or edit item descriptions in `src/data/items.h`.
 
 There are some planned future work if I get around to it, but no deadline.
 
