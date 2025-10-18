@@ -6,44 +6,41 @@ I stand on the shoulder of giants, so please credit all creators listed.
 
 ---
 
-## Pull instructions
-
-With a clean working directory, run the following commands:
-
-```bash
-git remote add montblanc https://github.com/montmoguri/pokeemerald-expansion.git
-git pull montblanc <branch-name>
-```
-
-Then sort out any merge conflicts and commit the merge.
-
----
-
-## swsh_summary_screen
+## Sword & Shield Summary Screen
 [Branch link](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_summary_screen)
 
 ![swsh_summary_screen_demo_1](https://github.com/user-attachments/assets/8ce7a0c8-90bc-4d58-a233-f4a4594c2c3c)
 ![swsh_summary_screen_demo_2](https://github.com/user-attachments/assets/d27495e8-df34-401d-8a16-803cc571c781)
 ![swsh_summary_screen_demo_3](https://github.com/user-attachments/assets/7246feaa-45d5-47be-ae3c-250a7fac5718)
 
-
-
 This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion). (Yeesh, even this whole wiki page markdown is heavily borrowed from Rave's.)
 
-It features configs in `include/swsh_summary_screen.h` for things like:
+**Pull instructions**
+
+With a clean working directory, run the following commands:
+
+```bash
+git remote add montblanc https://github.com/montmoguri/pokeemerald-expansion.git
+git pull montblanc swsh_summary_screen
+```
+
+Then sort out any merge conflicts and commit the merge.
+
+**FEATURES**
+(Most are configurable in `include/swsh_summary_screen.h`)
 - Nature colors
 - Show/hide: IV/EVs, PSS icons, Friendship level, Gigantamax, Tera type
 - Use SV type icon palettes instead of SwSh
+- Egg step-counter until hatch
 - Scrolling animated background
 
 **NOTES**
-> - This completely replaces the summary screen file, so you won’t receive upstream updates from pokeemerald-expansion for this screen. Supported only for the expansion master branch (not upcoming).
+> - Supported only for the expansion master branch (not upcoming).
 > - NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
 > - NOT SUPPORTED: Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
 
 **KNOWN ISSUE(S)**
-> - ⚠️ If you have the move Dragon Cheer in the first slot and press A to view its details on the Battle Moves page, the game will crash/reset. At the moment I'm not sure what's causing it. 🤷
-> - Most item descriptions on current expansion **should** fit in the Held Item print area; but there are cases, like `Leek` for example, that will not fit. Either change to FONT_SMALL or edit item descriptions in `src/data/items.h`.
+> - Most item descriptions on current expansion **should** fit in the Held Item print area. If not, edit item descriptions in `src/data/items.h`.
 
 There are some planned future work if I get around to it, but no deadline.
 
