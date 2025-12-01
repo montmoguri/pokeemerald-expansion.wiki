@@ -27,6 +27,7 @@ Then sort out any merge conflicts and commit the merge.
 
 ## Notes
 - Supported only for the expansion master branch (not upcoming).
+  - 2025-11-30: Updated to expansion 1.14.0. **Note:** the move Relearn in battle moves screen only supports Level-up move at the moment, I have not had time to nor am I sure I will implement the new options of move relearning from [#8040](https://github.com/rh-hideout/pokeemerald-expansion/pull/8040).
 - NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
 - NOT SUPPORTED: Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
 
