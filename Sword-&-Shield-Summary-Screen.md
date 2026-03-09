@@ -19,17 +19,17 @@ Then sort out any merge conflicts and commit the merge.
 
 ## Features
 (Most are configurable in `include/swsh_summary_screen.h`)
-- Nature colors
+- Nature colors (indicator for mint nature)
 - Show/hide: IV/EVs, PSS icons, Friendship level, Gigantamax, Tera type
-- Use SV type icon palettes instead of SwSh
+- SwSh type icons (w/ option to use SV type palette)
 - Egg step-counter until hatch
+- Characteristic on memo page
 - Scrolling animated background
 
 ## Notes
 - Supported only for the expansion master branch (not upcoming).
-  - 2025-11-30: Updated to expansion 1.14.0. **Note:** the move Relearn in battle moves screen only supports Level-up move at the moment, I have not had time to nor am I sure I will implement the new options of move relearning from [#8040](https://github.com/rh-hideout/pokeemerald-expansion/pull/8040).
+  - 2026-03-08: Updated to expansion 1.15.0
 - NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
-- NOT SUPPORTED: Trainer memo (e.g., met/traded/hatched location and level, etc.). Only nature is kept.
 
 **KNOWN ISSUE(S)**
 > - Most item descriptions on current expansion **should** fit in the Held Item print area. If not, edit item descriptions in `src/data/items.h`.
