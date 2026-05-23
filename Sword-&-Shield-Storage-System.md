@@ -1,8 +1,8 @@
 [Branch link](https://github.com/montmoguri/pokeemerald-expansion/tree/swsh_storage_system)
 
-![swsh_party_screen_demo_1](https://github.com/user-attachments/assets/b9bd59c1-03eb-4ea8-a1d2-7b3f2221e617)
-![swsh_party_screen_demo_2](https://github.com/user-attachments/assets/30dcc5d0-53df-4236-ab69-f706e102df27)
-![swsh_party_screen_demo_3](https://github.com/user-attachments/assets/3cf92b41-a1c1-4d0c-8e73-bb14ba0d2764)
+![swsh_storage_system_demo_1](https://github.com/user-attachments/assets/b9bd59c1-03eb-4ea8-a1d2-7b3f2221e617)
+![swsh_storage_system_demo_2](https://github.com/user-attachments/assets/30dcc5d0-53df-4236-ab69-f706e102df27)
+![swsh_storage_system_demo_3](https://github.com/user-attachments/assets/3cf92b41-a1c1-4d0c-8e73-bb14ba0d2764)
 
 This is a demake of the Pokemon storage system (PC) from Pokemon Sword and Shield.
 
