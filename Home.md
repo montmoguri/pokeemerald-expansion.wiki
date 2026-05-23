@@ -6,5 +6,6 @@ I stand on the shoulder of giants, so please credit all creators listed.
 
 - [Sword & Shield Summary Screen](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Summary-Screen)
 - [Sword & Shield Party Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Party-Menu)
+- [Sword & Shield Storage System (PC)](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Storage-System)
 
 Reach out to me on TAH Discord **@montblanc09** if you find any bugs. (Sorry I tend to ignore DMs unless I know you)
