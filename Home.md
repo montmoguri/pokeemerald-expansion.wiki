@@ -1,9 +1,10 @@
 # Montblanc's Pokeemerald Expansion Feature Branch(es)
 
-This is a feature branch repo for **RHH's pokeemerald-expansion** based on **pret's pokeemerald decomp**. The current version was built on 1.13.0, so I would recommend updating before pulling.
+This is a feature branch repo for **RHH's pokeemerald-expansion**. These feature branches are updated to 1.15.2, the update commit is clear so if you do are behind on expansion version, you can cherry-pick, as I believe most of these do not rely latest expansion features, except `.smol`.
 
 I stand on the shoulder of giants, so please credit all creators listed.
 
 - [Sword & Shield Summary Screen](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Summary-Screen)
+- [Sword & Shield Party Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Party-Menu)
 
 Reach out to me on TAH Discord **@montblanc09** if you find any bugs. (Sorry I tend to ignore DMs unless I know you)
