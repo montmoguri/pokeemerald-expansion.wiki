@@ -12,7 +12,7 @@ With a clean working directory, run the following commands:
 
 ```bash
 git remote add montblanc https://github.com/montmoguri/pokeemerald-expansion.git
-git pull montblanc swsh_party_menu
+git pull montblanc swsh_storage_system
 ```
 
 Then sort out any merge conflicts and commit the merge.
