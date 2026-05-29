@@ -29,7 +29,6 @@ Then sort out any merge conflicts and commit the merge.
 ## Notes
 - Supported only for the expansion master branch (not upcoming).
   - 2026-03-08: Updated to expansion 1.15.0
-- NOT SUPPORTED: Contest-related stuff. There is no contest-effects page. Sorry, I'm too lazy.
 
 **KNOWN ISSUE(S)**
 > - Most item descriptions on current expansion **should** fit in the Held Item print area. If not, edit item descriptions in `src/data/items.h`.
