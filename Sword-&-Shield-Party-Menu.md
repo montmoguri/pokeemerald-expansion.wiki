@@ -20,7 +20,10 @@ Then sort out any merge conflicts and commit the merge.
 ## Notes
 - Supported only for the expansion `master` branch (not upcoming)
 - Up-to-date to Expansion 1.15.0
-- **If you are currently using `swsh_summary_screen` branch, it is recommended that you update to current `swsh_summary_screen` before pulling this.** I have simplified a lot of summary screen call sites compared to earlier releases. If you do not want to update, then reference all the `_SwSh` call sites in `src/party_menu.c` and copy them into `src/swsh_party_menu.c`
+
+## Usage notes if using with `swsh_summary_screen`
+
+- As of 2026-05-29, the 2 branches should be able to merge together cleanly without issues.
 
 ## Usage notes if using with `swsh_storage_system`
 
