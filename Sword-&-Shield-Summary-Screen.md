@@ -6,7 +6,7 @@
 
 This is a demake of the summary screen from Pokemon Sword and Shield. It is based heavily on RavePossum's [BW Summary Screen for Expansion](https://github.com/ravepossum/pokeemerald-expansion/tree/bw_summary_screen_expansion). (Yeesh, even this whole wiki page markdown is heavily borrowed from Rave's.)
 
-## Pull instructions
+# Pull instructions
 
 With a clean working directory, run the following commands:
 
@@ -17,7 +17,7 @@ git pull montblanc swsh_summary_screen
 
 Then sort out any merge conflicts and commit the merge.
 
-## Features
+# Features
 (Most are configurable in `include/swsh_summary_screen.h`)
 - Nature colors (indicator for mint nature)
 - Show/hide: IV/EVs, PSS icons, Friendship level, Gigantamax, Tera type
@@ -26,9 +26,13 @@ Then sort out any merge conflicts and commit the merge.
 - Characteristic on memo page
 - Scrolling animated background
 
-## Notes
+# Notes
 - Supported only for the expansion master branch (not upcoming).
   - 2026-03-08: Updated to expansion 1.15.0
+
+## Usage notes if using with `swsh_party_menu`
+
+- As of 2026-05-29, the 2 branches should be able to merge together cleanly without issues.
 
 **KNOWN ISSUE(S)**
 > - Most item descriptions on current expansion **should** fit in the Held Item print area. If not, edit item descriptions in `src/data/items.h`.
