@@ -27,40 +27,40 @@ Then sort out any merge conflicts and commit the merge.
 ### `src/pokemon_storage_system.c`
 
 ```diff
-void PokemonPC_SetReturnToPartyCallback(MainCallback cb)
-{
-    sReturnToPartyCallback = cb;
-}
-+
+ void PokemonPC_SetReturnToPartyCallback(MainCallback cb)
+ {
+     sReturnToPartyCallback = cb;
+ }
+ 
 +bool8 PokemonPC_HasReturnToPartyCallback(void)
 +{
 +    return sReturnToPartyCallback != NULL;
 +}
-
-void ShowPokemonPCFromParty(void)
-{
++
+ void ShowPokemonPCFromParty(void)
+ {
 +    if (SWSH_STORAGE_SYSTEM)
 +    {
 +        ShowPokemonPCFromParty_SwSh();
 +        return;
 +    }
-    EnterPokeStorage(OPTION_MOVE_MONS);
-}
+     EnterPokeStorage(OPTION_MOVE_MONS);
+ }
 ```
 
 ### `include/pokemon_storage_system.h`
 
 ```diff
-void PokemonPC_SetReturnToPartyCallback(MainCallback cb);
+ void PokemonPC_SetReturnToPartyCallback(MainCallback cb);
 +bool8 PokemonPC_HasReturnToPartyCallback(void);
 ```
 
 ### `src/swsh_storage_system.c`
 
 ```diff
-static void CB2_ExitPokeStorage(void)
-{
-    sPreviousBoxOption = GetCurrentBoxOption();
+ static void CB2_ExitPokeStorage(void)
+ {
+     sPreviousBoxOption = GetCurrentBoxOption();
 -    gFieldCallback = FieldTask_ReturnToPcMenu;
 +#if SWSH_PARTY_MENU_PC_ACCESS
 +    if (PokemonPC_HasReturnToPartyCallback())
@@ -68,8 +68,8 @@ static void CB2_ExitPokeStorage(void)
 +    else
 +#endif
 +        gFieldCallback = FieldTask_ReturnToPcMenu;
-    SetMainCallback2(CB2_ReturnToField);
-}
+     SetMainCallback2(CB2_ReturnToField);
+ }
 ```
 
 
