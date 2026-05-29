@@ -1,6 +1,6 @@
 # Montblanc's Pokeemerald Expansion Feature Branch(es)
 
-This is a feature branch repo for **RHH's pokeemerald-expansion**. These feature branches are updated to 1.15.2, the update commit is clear so if you do are behind on expansion version, you can cherry-pick, as I believe most of these do not rely latest expansion features, except `.smol`.
+This is a feature branch repo for **RHH's pokeemerald-expansion**. These feature branches are updated to 1.15.2, but the update commit is clear so if you are behind on expansion version, you can cherry-pick. I believe most of these do not rely on latest expansion features, except `.smol`.
 
 I stand on the shoulder of giants, so please credit all creators listed.
 
