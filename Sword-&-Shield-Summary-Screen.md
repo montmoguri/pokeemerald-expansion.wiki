@@ -43,23 +43,34 @@ There are some planned future work if I get around to it, but no deadline.
 
 The UI works with the default font sheets in current expansion. However, I did include 'FRLG' inspired font sheets that specifically reduces the height of numbers and some punctuations to align with text height. (I think mine looks slightly better anyways...)
 
+### Post-1.15.2
+
+Changes in `fonts.c`
+
+```diff
+-ALIGNED(4) const u16 gFontShortLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short.png", ".latfont");
++ALIGNED(4) const u16 gFontShortLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_frlg_nums.png", ".latfont");
+
+-ALIGNED(4) const u16 gFontShortNarrowLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short_narrow.png", ".latfont");
++ALIGNED(4) const u16 gFontShortNarrowLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_frlg_nums_narrow.png", ".latfont");
+
+-ALIGNED(4) const u16 gFontShortNarrowerLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_short_narrower.png", ".latfont");
++ALIGNED(4) const u16 gFontShortNarrowerLatinGlyphs[] = INCGFX_U16("graphics/fonts/latin_frlg_nums_narrower.png", ".latfont");
+```
+
+### Pre-1.15.2
+
 Make these changes in `graphics_file_rules.mk`. You might need to `make clean` and build again, sometimes it doesn't pick up changes to this file.
 
 ```diff
 - $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short.png
 + $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums.png
-```
 
+- $(FONTGFXDIR)/short_narrow.latfont: $(FONTGFXDIR)/latin_short_narrow.png
++ $(FONTGFXDIR)/short_narrow.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrow.png
 
-```diff
-- $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short_narrow.png
-+ $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrow.png
-```
-
-
-```diff
-- $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_short_narrower.png
-+ $(FONTGFXDIR)/short.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrower.png
+- $(FONTGFXDIR)/short_narrower.latfont: $(FONTGFXDIR)/latin_short_narrower.png
++ $(FONTGFXDIR)/short_narrower.latfont: $(FONTGFXDIR)/latin_frlg_nums_narrower.png
 ```
 
 ## Credits
