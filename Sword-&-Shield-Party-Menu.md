@@ -81,6 +81,7 @@ Then sort out any merge conflicts and commit the merge.
 - Kasen (item multi-use for medicine, exp/rare candies, EV items/berries)
 - hedara (idea of ~~sprite~~ text printing on transparent window and sprite 1 priority below)
 - Archie (comfy_anim spam)
+- ShantyTown (for actually creating comfy_anim) - kudos to ruby for reminding me
 - Doodle (idea to animate item switching)
 ---
 
