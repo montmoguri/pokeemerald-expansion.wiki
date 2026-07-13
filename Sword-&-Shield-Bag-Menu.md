@@ -34,6 +34,7 @@ Then sort out any merge conflicts and commit the merge.
 Make sure you pull at least up to [`9c2b81b`](https://github.com/rh-hideout/pokeemerald-expansion/commit/9c2b81bd46aeb81a182a1d3a302e2f1f6883a030) on the party menu branch.
 
 # Credits
+- ShantyTown (coding comfy_anim) and Archie (spreading the gospel of comfy_anim)
 - Kasen (item multi use code, borrowed from party menu)
 - Zatsu (visual feedback) and PCG (playtesting)
 
