@@ -17,6 +17,14 @@ git pull montblanc swsh_bag_menu
 
 Then sort out any merge conflicts and commit the merge.
 
+# Features
+
+(Configurable in `include/config/swsh_item_menu.h`)
+- Contest info for TM/HM pocket
+- Berry stats and tag description
+- Use/give item to Pokemon directly in bag (skip party menu)
+- Use item directly in bag during battle (skip party menu)
+
 # Notes
 - Supported only for the expansion `master` branch (not upcoming)
 - Up-to-date to Expansion 1.16.2
