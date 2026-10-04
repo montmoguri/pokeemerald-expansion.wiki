@@ -65,7 +65,7 @@ Then sort out any merge conflicts and commit the merge.
  {
      sPreviousBoxOption = GetCurrentBoxOption();
 -    gFieldCallback = FieldTask_ReturnToPcMenu;
-+#if SWSH_PARTY_MENU_PC_ACCESS
++#if SWSH_PARTY_PC_ACCESS
 +    if (PokemonPC_HasReturnToPartyCallback())
 +        gFieldCallback = CB2_ReopenPartyMenuFromPC;
 +    else
