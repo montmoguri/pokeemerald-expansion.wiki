@@ -9,4 +9,4 @@ I stand on the shoulder of giants, so please credit all creators listed.
 - [Sword & Shield Storage System (PC)](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Storage-System)
 - [Sword & Shield Bag Menu](https://github.com/montmoguri/pokeemerald-expansion/wiki/Sword-&-Shield-Bag-Menu)
 
-Reach out to me on TAH Discord **@montblanc09** if you find any bugs. (Sorry I tend to ignore DMs unless I know you)
+Reach out to me on TAH Discord **@montmoguri** if you find any bugs. (Sorry I tend to ignore DMs unless I know you)
